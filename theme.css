@@ -1,0 +1,25 @@
+@import "tailwindcss";
+/* 
+GHAR KUNJ - REAL ESTATE AGENCY 
+*/
+@theme {
+    /* Brand Colors */
+    --color-primary: #263D32;
+    --color-primary-hover: #1C2F26;
+    --color-accent: #B38A4A;
+    --color-accent-hover: #96713C;
+    --color-terracotta: #A65D43;
+    /* Surface & Text colors */
+    --color-surface-bg: #F4EFE3;
+    --color-ink: #34382F;
+    --color-ink-muted: #777367;
+    --color-surface: #FFFCF6;
+    --color-surface-muted: #EAE2D3;
+    --color-border: #DED4C2;
+    /* Typography */
+    --font-heading: "Playfair Display", Georgia, serif;
+    --font-body: "Inter", system-ui, -apple-system, sans-serif;
+}
+h1, h2, h3, .font-heading {
+    font-family: var(--font-heading);
+}
